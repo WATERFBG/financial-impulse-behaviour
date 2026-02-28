@@ -1,0 +1,4 @@
+,accuracy,f1_weighted,auc_ovr
+Random Forest,0.9009,0.9052,0.9627
+Gradient Boosting,0.9061,0.9021,0.9557
+Ensemble,0.9051,0.9047,0.963

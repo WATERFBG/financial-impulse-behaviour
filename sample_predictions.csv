@@ -1,0 +1,21 @@
+user_id,age,income_bucket,social_media_usage,impulse_risk_score,impulse_risk_label,recommended_nudge
+3304,29,high,high,37.19,Medium,🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+2604,22,low,low,57.49,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+4233,28,mid,medium,58.71,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+1985,25,low,high,58.53,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+1584,18,high,high,65.72,High,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+1374,20,mid,high,50.2,Medium,🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+2446,20,high,medium,37.66,Medium,🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+4388,22,high,medium,41.52,Medium,🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+3011,25,high,high,70.67,High,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+3664,20,low,medium,56.09,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+3809,27,low,low,63.84,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+4614,28,mid,low,44.16,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+3630,24,low,medium,49.38,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+872,29,low,low,59.93,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+1587,22,low,high,61.81,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+489,29,low,low,62.31,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+2835,26,mid,high,62.29,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+1854,22,low,low,52.83,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+509,21,low,low,50.07,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
+2359,24,low,high,62.71,Medium,⚠️ You're spending over 80% of income — consider a monthly budget cap. | 🎮 High spending in impulse categories. Try a 24-hour rule before non-essential purchases.
